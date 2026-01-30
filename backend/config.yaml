@@ -1,0 +1,7 @@
+# Sample config for cutout_lapse
+fps: 30
+resolution: same
+video: video.mp4
+workers: 4
+feather: 0.0
+normalize: false
